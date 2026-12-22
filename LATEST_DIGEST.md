@@ -1,20 +1,20 @@
 # 📡 GitHub 三日精選雷達｜2026-12-22
 
-> 更新時間：`2026-12-22 11:26 (台北時間)`｜適用環境：**Chrome OS (Chromebook) × Antigravity Web**
+> 更新時間：`2026-12-22 11:32 (台北時間)`｜適用環境：**Chrome OS (Chromebook) × Antigravity Web**
 > 🌐 互動看板網頁（支援分類篩選、收藏＆一鍵複製給 Antigravity 研究）：https://weihanchangtw-glitch.github.io/github-radar/
 
 ## 🔥 近 10 天 GitHub 爆紅新星（Chrome OS 友善過濾）
 
-- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** 🆕｜`★9,698`｜🐧 Linux / CLI｜更新 `2026-12-21`
+- **[jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)** 🆕｜`★9,706`（`+8★`）｜🐧 Linux / CLI｜更新 `2026-12-21`
   - 🐧 Linux / CLI｜近期快速竄紅的開源新專案，建議點進 README 評估能否串進 Antigravity 或 Chrome OS 工作流。
   - 原文簡介：LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
-- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)**｜`★35,363`｜🧩 Skill / 外掛｜更新 `2026-12-22`
+- **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)**｜`★35,366`（`+3★`）｜🧩 Skill / 外掛｜更新 `2026-12-22`
   - 🧩 Skill / 外掛｜近期快速竄紅的開源新專案，建議點進 README 評估能否串進 Antigravity 或 Chrome OS 工作流。
   - 原文簡介：A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
-- **[azakhary/humanoit](https://github.com/azakhary/humanoit)** 🆕｜`★6,310`｜🌐 Web / 瀏覽器｜更新 `2026-12-21`
+- **[azakhary/humanoit](https://github.com/azakhary/humanoit)** 🆕｜`★6,313`（`+3★`）｜🌐 Web / 瀏覽器｜更新 `2026-12-21`
   - 🌐 Web / 瀏覽器｜近期快速竄紅的開源新專案，建議點進 README 評估能否串進 Antigravity 或 Chrome OS 工作流。
   - 原文簡介：Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.
-- **[saadkamal/opensky](https://github.com/saadkamal/opensky)** 🆕｜`★7,111`｜🌐 Web / 瀏覽器｜更新 `2026-12-22`
+- **[saadkamal/opensky](https://github.com/saadkamal/opensky)** 🆕｜`★7,114`（`+3★`）｜🌐 Web / 瀏覽器｜更新 `2026-12-22`
   - 🌐 Web / 瀏覽器｜近期快速竄紅的開源新專案，建議點進 README 評估能否串進 Antigravity 或 Chrome OS 工作流。
   - 原文簡介：The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
 - **[lymvista/DeskDive](https://github.com/lymvista/DeskDive)** 🆕｜`★5,023`｜🧩 Skill / 外掛｜更新 `2026-12-21`
@@ -26,13 +26,13 @@
 - **[biTQ-m/awesome-antigravity-plugins](https://github.com/biTQ-m/awesome-antigravity-plugins)**｜`★240`｜🧩 Skill / 外掛｜更新 `2026-12-21`
   - 專為 Google Antigravity 整理的外掛、Sidecar 與省 Token 加速工具清單，適合隨時挖寶升級工作流。
   - 原文簡介：🌟 Curated list of awesome Google Antigravity plugins, UI Sidecars, Desktop HUDs, CLI statuslines, MCP bundles, Skills & Marketplace extensions (English / 中文)
-- **[mattpocock/skills](https://github.com/mattpocock/skills)**｜`★354,762`｜🧩 Skill / 外掛｜更新 `2026-12-21`
+- **[mattpocock/skills](https://github.com/mattpocock/skills)**｜`★354,767`（`+5★`）｜🧩 Skill / 外掛｜更新 `2026-12-21`
   - 工程師實戰 .agents Skill 範本庫，品質極高，適合參考寫法來客製自己的 Skill。
   - 原文簡介：Skills for Real Engineers. Straight from my .agents directory.
-- **[garrytan/gstack](https://github.com/garrytan/gstack)**｜`★145,305`｜🧩 Skill / 外掛｜更新 `2026-12-22`
+- **[garrytan/gstack](https://github.com/garrytan/gstack)**｜`★145,307`（`+2★`）｜🧩 Skill / 外掛｜更新 `2026-12-22`
   - YC 執行長 Garry Tan 的實戰 Agent 工作流：強調自動截圖 QA 驗收與防誤刪護欄。
   - 原文簡介：Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
-- **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)**｜`★53,546`｜🧩 Skill / 外掛｜更新 `2026-12-21`
+- **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)**｜`★53,553`（`+7★`）｜🧩 Skill / 外掛｜更新 `2026-12-21`
   - 收錄 3,899+ 個跨平台 SKILL.md（前身就是 Antigravity Awesome Skills），找現成 Agent Skill 的首選總目錄。
   - 原文簡介：3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 - **[VoltAgent/claude-code-skills](https://github.com/VoltAgent/claude-code-skills)**｜`★38,442`｜🧩 Skill / 外掛｜更新 `2026-12-21`
@@ -47,7 +47,7 @@
 - **[harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo)**｜`★150,195`｜🤖 AI 雲端工具｜更新 `2026-12-22`
   - 輸入主題或關鍵字就能一鍵自動配音、上字幕與剪輯短影音的開源 AI 工作流。
   - 原文簡介：利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.
-- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)**｜`★111,626`｜🧩 Skill / 外掛｜更新 `2026-12-22`
+- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)**｜`★111,627`（`+1★`）｜🧩 Skill / 外掛｜更新 `2026-12-22`
   - 爆紅開源 AI 影片編輯器，讓 AI Agent 直接讀取實拍素材、下指令剪輯與套轉場，適合整理旅遊影片！
   - 原文簡介：Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
 - **[OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)**｜`★90,254`｜🤖 AI 雲端工具｜更新 `2026-12-18`
@@ -59,7 +59,7 @@
 
 ## 📈 理財投資與個人資產看板
 
-- **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)**｜`★126,998`｜🌐 Web / 瀏覽器｜更新 `2026-12-15`
+- **[TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)**｜`★126,999`（`+1★`）｜🌐 Web / 瀏覽器｜更新 `2026-12-15`
   - 多角色 AI 金融研究團隊（基本面／情緒／技術／風控分析師自動辯論產出投資報告）。
   - 原文簡介：TradingAgents: Towards Agentic Finance Research
 - **[actualbudget/actual](https://github.com/actualbudget/actual)**｜`★30,976`｜🌐 Web / 瀏覽器｜更新 `2026-12-22`
