@@ -1,0 +1,69 @@
+name: GitHub 3-Day Radar Scan
+
+on:
+  schedule:
+    # Every 3 days at 01:00 UTC = 09:00 Asia/Taipei (UTC+8)
+    - cron: '0 1 */3 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Run Chrome OS x 4-Pillar GitHub Radar scan
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/scan_github.py
+
+      - name: Commit & push updated radar data
+        run: |
+          git config user.name "weihanchangtw-glitch"
+          git config user.email "368839349+weihanchangtw-glitch@users.noreply.github.com"
+          git add data/radar.json data/history.json LATEST_DIGEST.md
+          if ! git diff --cached --quiet; then
+            TODAY=$(TZ=Asia/Taipei date +%Y-%m-%d)
+            git commit -m "radar: update 3-day GitHub digest (${TODAY})"
+            git push
+          else
+            echo "No data changes to commit."
+          fi
+
+      - name: Publish 3-day digest Issue (with auto-cleanup of old issues)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          TODAY=$(TZ=Asia/Taipei date +%Y-%m-%d)
+          TITLE="[GitHub 雷達] ${TODAY} Chrome OS × AI・影片・理財・旅遊精選"
+
+          # Avoid duplicate issue on same day
+          EXISTING=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --search "in:title \"[GitHub 雷達] ${TODAY}\"" --json number --jq '.[0].number // empty')
+          if [ -n "$EXISTING" ]; then
+            gh issue edit "$EXISTING" --repo "$GITHUB_REPOSITORY" --body-file LATEST_DIGEST.md
+            echo "Updated existing digest issue #${EXISTING}"
+          else
+            # Add mention so repo owner receives GitHub notification
+            {
+              echo "cc @weihanchangtw-glitch"
+              echo ""
+              cat LATEST_DIGEST.md
+            } > /tmp/issue_body.md
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file /tmp/issue_body.md
+          fi
+
+          # Keep only the 3 newest radar issues open so the Issues tab stays clean
+          OLD_ISSUES=$(gh issue list --repo "$GITHUB_REPOSITORY" --state open --limit 30 --json number,title --jq '[.[] | select(.title | startswith("[GitHub 雷達]"))] | .[3:] | .[].number')
+          for num in $OLD_ISSUES; do
+            gh issue close "$num" --repo "$GITHUB_REPOSITORY" --comment "已自動歸檔舊期雷達，最新一期請看最新 Issue 或互動網頁看板。"
+          done
